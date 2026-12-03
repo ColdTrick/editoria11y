@@ -7,7 +7,7 @@ use ColdTrick\BlogTools\Notifications\PublishBlogOwnerHandler;
 
 return [
 	'plugin' => [
-		'version' => '0.1',
+		'version' => '1.0',
 		'dependencies' => [
 			'ckeditor' => [],
 		],
